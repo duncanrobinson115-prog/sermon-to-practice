@@ -133,12 +133,7 @@ function mount(root: HTMLElement): void {
   }
 
   function guardrailEl(): HTMLElement {
-    return el(
-      "aside",
-      { class: "card guard", role: "note" },
-      el("strong", {}, "A brief guardrail. "),
-      GUARDRAIL
-    );
+    return el("aside", { class: "card guard", role: "note" }, GUARDRAIL);
   }
 
   function renderImport(): void {

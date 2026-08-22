@@ -94,7 +94,8 @@ describe("exported body content", () => {
   });
 
   it("includes the pastoral guardrail and thesis", () => {
-    expect(markdown).toContain("not counselling or spiritual direction");
+    expect(markdown).toContain("this tool is in alpha");
+    expect(markdown).toContain("discern, edit, or reject what is generated");
     expect(markdown).toContain("Known for love that flows from the gospel.");
   });
 

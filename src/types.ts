@@ -39,6 +39,6 @@ export interface AppState {
 }
 
 export const GUARDRAIL =
-  "A note before you begin: this plan is a devotional aid, not counselling or spiritual direction. " +
-  "If the week surfaces destabilising material — persistent despair, trauma memories, thoughts of harm — please bring it to a pastor, doctor, or qualified clinician. " +
-  "You do not process heavy things alone here, and slowing down is wisdom, not weakness.";
+  "A note before you begin: this tool is in alpha. It should never replace the time you spend reading, praying, and discerning whether a formation plan is appropriate for your community. " +
+  "AI helped build this tool, but it cannot do your pastoral work for you. When engaging challenging topics, create appropriate space for people to process their feelings safely and honestly. " +
+  "Be prayerful and faithful, and take the time, as the Spirit leads, to discern, edit, or reject what is generated.";
