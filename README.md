@@ -11,6 +11,8 @@ HTML, JavaScript, and CSS over the network; imported sermons and plans remain in
 the browser's unencrypted origin-local `localStorage` until the user resets the app
 or clears site data. Do not import material that should not be stored on that device.
 
+**Try it:** https://duncanrobinson115-prog.github.io/sermon-to-practice/
+
 ## Quick start
 
 ```bash
